@@ -1,0 +1,19 @@
+{
+    "success": true,
+    "data": {
+        "_id": "6a2ecaf8d0745043040420f0",
+        "poNumber": "CI4PO05788",
+        "__v": 0,
+        "createdAt": "2026-06-14T15:38:32.238Z",
+        "grnIds": [
+            "6a2ece27bacf978c35d05ec6"
+        ],
+        "invoiceIds": [
+            "6a2ecde3bacf978c35d05ec5"
+        ],
+        "poId": "6a2ecaf7bacf978c35d05ec4",
+        "reasons": [],
+        "status": "matched",
+        "updatedAt": "2026-06-14T15:52:07.946Z"
+    }
+}
